@@ -16,12 +16,13 @@ function App() {
   return (
     <>
       {allData.map((item) => (
+          
         <div className="amin">
           <>
             <li>{item.title}</li>
             <li>{item.price}</li>
             <li>{item.description}</li>
-            <img src={item.thumbnail} alt="" className="ok"/>
+            <img src={item.thumbnail} alt="" className="ok" />
           </>
         </div>
       ))}
